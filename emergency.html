@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24/7 Emergency Plumbing | Smith Plumbing & Heating | Columbus, OH</title>
+  <meta name="description" content="Plumbing emergency in Columbus? Smith Plumbing responds in 45 minutes — 24/7/365. Burst pipes, sewer backups, no hot water. Call (555) 247-3748 NOW." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar" style="background:var(--emergency-dark,#b91c1c);">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item">
+          <i class="fas fa-exclamation-triangle" style="color:#fca5a5;"></i>
+          <span style="font-weight:700;">EMERGENCY LINE — 24/7/365</span>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-item">
+          <i class="fas fa-phone-alt" style="color:#fca5a5;"></i>
+          <a href="tel:5552473748" style="color:white;font-weight:700;font-size:1rem;">(555) 247-3748</a>
+        </div>
+        <div class="top-bar-item">
+          <i class="fas fa-clock"></i>
+          <span>45-Minute Guaranteed Response</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" style="background:rgba(17,24,39,0.95);">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🔧</div>
+        <div class="logo-text">
+          Smith Plumbing
+          <span>& Heating Co.</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="emergency.html" class="nav-emergency active"><i class="fas fa-phone-alt"></i> 24/7 Emergency</a></li>
+      </ul>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- EMERGENCY HERO -->
+  <div class="emergency-hero">
+    <div class="container">
+      <div class="pulse-ring">
+        <i class="fas fa-phone-alt"></i>
+      </div>
+      <span class="section-label" style="background:rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);margin-bottom:1.25rem;display:inline-block;">Emergency Dispatch Available Now</span>
+      <h1>Plumbing Emergency?<br>We're Here 24/7</h1>
+      <p>Don't wait — our licensed plumbers are standing by right now. Guaranteed arrival in Columbus within 45–60 minutes, any time of day or night.</p>
+      <a href="tel:5552473748" class="btn btn-white btn-lg" style="background:white;color:#dc2626;font-weight:800;display:inline-flex;align-items:center;gap:0.75rem;font-size:1.2rem;padding:1.1rem 2.75rem;border-radius:12px;margin-bottom:1.5rem;">
+        <i class="fas fa-phone-alt" style="animation:pulse-emergency 1.5s infinite;"></i>
+        Call (555) 247-3748 NOW
+      </a>
+      <div style="display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:1.5rem;">
+        <div style="color:rgba(255,255,255,0.85);font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;">
+          <i class="fas fa-check-circle" style="color:#86efac;"></i> No overtime charges
+        </div>
+        <div style="color:rgba(255,255,255,0.85);font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;">
+          <i class="fas fa-check-circle" style="color:#86efac;"></i> Licensed & insured
+        </div>
+        <div style="color:rgba(255,255,255,0.85);font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;">
+          <i class="fas fa-check-circle" style="color:#86efac;"></i> Upfront pricing
+        </div>
+        <div style="color:rgba(255,255,255,0.85);font-size:0.9rem;display:flex;align-items:center;gap:0.5rem;">
+          <i class="fas fa-check-circle" style="color:#86efac;"></i> 45-min response
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMERGENCY CONTENT -->
+  <div class="emergency-content">
+    <div class="container">
+      <div class="emergency-grid">
+
+        <!-- BOOKING FORM -->
+        <div class="emergency-form-card">
+          <h3><i class="fas fa-bolt" style="color:var(--emergency);margin-right:0.5rem;"></i>Book Emergency Service Online</h3>
+          <p>If you can't call, fill out this form and we'll dispatch a plumber immediately. We monitor this form 24/7.</p>
+
+          <form id="emergency-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="e-name">Your Name *</label>
+                <input type="text" id="e-name" name="name" class="form-input" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="e-phone">Phone Number *</label>
+                <input type="tel" id="e-phone" name="phone" class="form-input" placeholder="(555) 000-0000" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="e-address">Emergency Address *</label>
+              <input type="text" id="e-address" name="address" class="form-input" placeholder="123 Main St, Columbus, OH" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="e-type">Type of Emergency *</label>
+              <select id="e-type" name="emergency_type" class="form-select" required>
+                <option value="">Select emergency type...</option>
+                <option value="Burst or Broken Pipe">Burst or Broken Pipe</option>
+                <option value="Sewer Backup / Flooding">Sewer Backup / Flooding</option>
+                <option value="Gas Leak (call 911 first!)">Gas Leak (call 911 first!)</option>
+                <option value="No Hot Water">No Hot Water</option>
+                <option value="Overflowing Toilet">Overflowing Toilet</option>
+                <option value="Major Water Leak">Major Water Leak</option>
+                <option value="Frozen Pipes">Frozen Pipes</option>
+                <option value="Drain Backup">Drain Backup</option>
+                <option value="Other Emergency">Other Emergency</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="e-desc">Describe the Emergency *</label>
+              <textarea id="e-desc" name="description" class="form-textarea" placeholder="Please describe what's happening in detail. Is the water shut off? Is there visible flooding? The more you can tell us, the better prepared we'll be." required style="min-height:100px;"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="e-water">Is water shut off?</label>
+                <select id="e-water" name="water_shutoff" class="form-select">
+                  <option value="No">No — water is still running</option>
+                  <option value="Yes">Yes — I've shut off the main valve</option>
+                  <option value="Unsure">I'm not sure where the shut-off is</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="e-access">Home Access</label>
+                <select id="e-access" name="access" class="form-select">
+                  <option value="Home now">I'm home now</option>
+                  <option value="Can be home in 30 min">Can be home in 30 min</option>
+                  <option value="Neighbor has key">Neighbor has a key</option>
+                  <option value="Lockbox">There's a lockbox</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-emergency" style="width:100%;justify-content:center;font-size:1.1rem;padding:1.1rem;">
+              <i class="fas fa-bolt"></i> DISPATCH EMERGENCY PLUMBER NOW
+            </button>
+            <p style="font-size:0.8rem;color:var(--gray-400);text-align:center;margin-top:0.875rem;">
+              <i class="fas fa-mobile-alt"></i> You'll receive a text confirmation + plumber's ETA immediately.
+            </p>
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="emergency-sidebar">
+          <div class="emergency-phone-card">
+            <h3>Fastest Option — Call Now</h3>
+            <a href="tel:5552473748" class="phone-number">(555) 247-3748</a>
+            <p>Live dispatcher available<br>24 hours / 7 days / 365 days</p>
+          </div>
+
+          <div class="tips-card">
+            <h3><i class="fas fa-lightbulb"></i> What to Do Right Now</h3>
+            <ul class="tips-list">
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Shut off your main water valve</strong> — usually near your water meter or where the main enters your home.</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Turn off your water heater</strong> — this prevents overheating when there's no water pressure.</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Avoid all drains and toilets</strong> — especially if you have a sewer backup.</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Move valuables off the floor</strong> — protect belongings from water damage while you wait.</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Take photos or video</strong> — document the damage for insurance purposes.</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span><strong>Gas leak? Evacuate immediately</strong> — call 911 first, then us after you're safe.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tips-card">
+            <h3><i class="fas fa-map-marker-alt" style="color:var(--primary);"></i> We Service</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.5rem;">
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Columbus</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Dublin</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Powell</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Westerville</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Gahanna</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Grove City</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Hilliard</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Upper Arlington</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Worthington</span>
+              <span style="background:var(--gray-100);padding:0.35rem 0.75rem;border-radius:999px;font-size:0.8rem;">Pickerington</span>
+            </div>
+          </div>
+
+          <div style="background:var(--gray-100);border-radius:16px;padding:1.5rem;text-align:center;">
+            <div style="font-size:1.75rem;font-weight:900;color:var(--dark);">4.9★</div>
+            <div style="font-size:0.85rem;color:var(--gray-600);margin-bottom:0.5rem;">Average Google Rating</div>
+            <div style="font-size:0.75rem;color:var(--gray-400);">Based on 1,200+ verified reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:1.25rem;display:inline-flex;">
+            <div class="logo-icon">🔧</div>
+            <div class="logo-text" style="color:white;">Smith Plumbing<span>& Heating Co.</span></div>
+          </a>
+          <p>Columbus, Ohio's most trusted plumbing company since 1987. Emergency line staffed 24/7 — we're always ready.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Emergency Plumbing</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Drain Cleaning</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Water Heater Services</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Sewer Line Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Get a Free Quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>4821 Riverside Drive, Columbus, OH 43215</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="tel:5552473748">(555) 247-3748</a>
+          </div>
+          <div class="footer-emergency">
+            <p><i class="fas fa-exclamation-triangle"></i> 24/7 Emergency</p>
+            <a href="tel:5552473748"><i class="fas fa-phone-alt"></i> (555) 247-3748</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Smith Plumbing & Heating Co. All rights reserved. | LIC #OH-PLB-78901</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CHATBOT -->
+  <button class="chatbot-toggle" aria-label="Open Chat">
+    <i class="fas fa-comment-dots"></i>
+    <span class="chat-notification" style="display:none">1</span>
+  </button>
+  <div class="chatbot-window">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">🔧</div>
+      <div class="chatbot-header-info">
+        <h4>Smith Plumbing Support</h4>
+        <p><span class="online-dot"></span>Sarah — Available 24/7</p>
+      </div>
+      <button class="chatbot-close" aria-label="Close chat"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chatbot-messages"></div>
+    <div class="chatbot-quick-replies"></div>
+    <div class="chatbot-input-area">
+      <input type="text" class="chatbot-input" placeholder="Type a message..." aria-label="Chat message" />
+      <button class="chatbot-send" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <!-- EMERGENCY BOOKING SUCCESS MODAL -->
+  <div class="modal-overlay" id="emergency-success-modal">
+    <div class="modal-card">
+      <div class="modal-icon" style="background:rgba(220,38,38,0.12);color:var(--emergency);">
+        <i class="fas fa-bolt"></i>
+      </div>
+      <h3>Emergency Plumber Dispatched!</h3>
+      <p>We've received your emergency request. A licensed plumber is being dispatched to your location <strong>right now</strong>.</p>
+      <div class="text-alert-banner">
+        <i class="fas fa-mobile-alt"></i>
+        <div>
+          <strong>Expect a call within 5 minutes</strong> from your plumber with their exact ETA. Average arrival time: <strong>45 minutes</strong>.
+        </div>
+      </div>
+      <div class="modal-sequence" style="margin-top:1.25rem;">
+        <h4>What Happens Next</h4>
+        <div class="sequence-step">
+          <div class="sequence-dot" style="background:var(--emergency);"></div>
+          <span>Plumber dispatched from nearest location</span>
+          <span class="step-time">Now</span>
+        </div>
+        <div class="sequence-step">
+          <div class="sequence-dot" style="background:var(--emergency);"></div>
+          <span>Plumber calls you with ETA</span>
+          <span class="step-time">Within 5 min</span>
+        </div>
+        <div class="sequence-step">
+          <div class="sequence-dot" style="background:var(--emergency);"></div>
+          <span>Plumber arrives at your home</span>
+          <span class="step-time">45–60 min</span>
+        </div>
+        <div class="sequence-step">
+          <div class="sequence-dot" style="background:var(--emergency);"></div>
+          <span>Problem assessed & resolved</span>
+          <span class="step-time">Same visit</span>
+        </div>
+      </div>
+      <p style="font-size:0.85rem;font-weight:600;color:var(--emergency);margin-top:0.75rem;">
+        <i class="fas fa-phone-alt"></i> If this is a GAS LEAK, call 911 first and evacuate immediately!
+      </p>
+      <button class="btn btn-emergency modal-close-btn" style="margin-top:1rem;width:100%;justify-content:center;">
+        <i class="fas fa-check"></i> Understood — I'll Wait for the Call
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
