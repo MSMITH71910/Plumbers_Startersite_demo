@@ -160,17 +160,17 @@ section {
 /* ===== NAVBAR ===== */
 .navbar {
   position: fixed;
-  top: 0;
+  top: 38px;
   width: 100%;
   z-index: 1000;
   transition: all 0.3s ease;
   background: transparent;
-  padding: 1.2rem 0;
+  padding: 1.4rem 0;
 }
 
 .navbar.scrolled {
   background: var(--dark);
-  padding: 0.8rem 0;
+  padding: 1rem 0;
   box-shadow: var(--shadow-lg);
 }
 
@@ -261,6 +261,10 @@ section {
 
 /* ===== TOP BAR ===== */
 .top-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1001;
   background: var(--primary-dark);
   padding: 0.5rem 0;
   font-size: 0.85rem;
@@ -320,7 +324,7 @@ section {
 .hero-content {
   position: relative;
   z-index: 2;
-  padding-top: 6rem;
+  padding-top: 9rem;
 }
 
 .hero-badge {
@@ -687,7 +691,7 @@ section {
 
 /* ===== PAGE HERO ===== */
 .page-hero {
-  padding: 8rem 0 4rem;
+  padding: 10.5rem 0 4rem;
   background: linear-gradient(135deg, var(--dark) 0%, var(--primary-dark) 100%);
   position: relative;
   overflow: hidden;
@@ -1200,7 +1204,7 @@ section {
 /* ===== EMERGENCY PAGE ===== */
 .emergency-hero {
   background: linear-gradient(135deg, #7f1d1d 0%, #dc2626 100%);
-  padding: 8rem 0 4rem;
+  padding: 10.5rem 0 4rem;
   text-align: center;
   position: relative;
 }
